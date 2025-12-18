@@ -76,7 +76,7 @@
 
 ### 1. Clone repository
 ```bash
-git clone https://github.com/AppDatVeXe4F/4FBooking.git
+https://github.com/itkhair05/Appdatvexekhach.git
 cd 4FBooking
 ```
 
@@ -192,22 +192,6 @@ Chúng tôi hoan nghênh mọi đóng góp! Vui lòng:
 4. Push lên branch (`git push origin feature/AmazingFeature`)
 5. Mở Pull Request
 
-## 📝 License
-
-Dự án này được phát triển bởi nhóm **AppDatVeXe4F**.
-
-## 👥 Thành viên nhóm
-
-- **itkhair05** - Dương Thế Khải
-- **Knuwlottie** - Huỳnh Lê Khả Như
-- **VanTruong475** - Nguyễn Văn Trường
-- **NhatThuy26n** - Tống Nhật Thúy
-
-## 📞 Liên hệ
-
-Nếu có bất kỳ câu hỏi hoặc đề xuất nào, vui lòng tạo một [Issue](https://github.com/AppDatVeXe4F/4FBooking/issues) trên GitHub.
-
----
 
 **Made with ❤️ by AppDatVeXe4F Team**
 
