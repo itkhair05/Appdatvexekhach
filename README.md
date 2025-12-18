@@ -77,7 +77,6 @@
 ### 1. Clone repository
 ```bash
 https://github.com/itkhair05/Appdatvexekhach.git
-cd 4FBooking
 ```
 
 ### 2. Cấu hình Firebase
@@ -182,16 +181,7 @@ service cloud.firestore {
 }
 ```
 
-## 🤝 Đóng góp
+## 🤝 Liên hệ
+Email: duongthekhai.dev@gmail.com
 
-Chúng tôi hoan nghênh mọi đóng góp! Vui lòng:
-
-1. Fork repository
-2. Tạo feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit các thay đổi (`git commit -m 'Add some AmazingFeature'`)
-4. Push lên branch (`git push origin feature/AmazingFeature`)
-5. Mở Pull Request
-
-
-**Made with ❤️ by AppDatVeXe4F Team**
 
